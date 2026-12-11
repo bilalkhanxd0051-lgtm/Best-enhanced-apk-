@@ -1,0 +1,6 @@
+{
+  "name": "KAPTAAN AI VIDEO ENHANCER",
+  "description": "One Click. Crystal Clear. Ultra HD 4K. Real server-side AI video analysis, restoration, 4K upscaling, stabilization, and complete editing studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
